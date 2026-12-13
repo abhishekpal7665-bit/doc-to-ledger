@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    environment:
+      D2L_OLLAMA_URL: http://ollama:11434
+    volumes: ["d2l-data:/data"]
+    depends_on: [ollama]
+
+  # Local LLM runtime. Remove the deploy block on machines without an NVIDIA GPU.
+  ollama:
+    image: ollama/ollama:latest
+    ports: ["11434:11434"]
+    volumes: ["ollama-models:/root/.ollama"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  d2l-data:
+  ollama-models:

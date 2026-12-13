@@ -1,0 +1,2424 @@
+{
+  "name": "qwen2.5-14b",
+  "extractor": "ollama:qwen2.5:14b",
+  "summary": {
+    "field_accuracy": 0.7083333333333333,
+    "line_item_f1": 0.8097345132743362,
+    "line_item_precision": 1.0,
+    "line_item_recall": 0.6802973977695167,
+    "document_exact_match": 0.7,
+    "acc_invoice_number": 0.7,
+    "acc_vendor": 0.7,
+    "acc_invoice_date": 0.7,
+    "acc_currency": 0.7,
+    "acc_po_number": 0.7666666666666667,
+    "acc_subtotal": 0.7,
+    "acc_tax": 0.7,
+    "acc_total": 0.7,
+    "documents": 60,
+    "status_ok": 0.5833333333333334,
+    "status_failed": 0.3,
+    "error_detection_rate": 0.6363636363636364,
+    "false_alarm_rate": 0.0,
+    "ungrounded_doc_rate": 0.0,
+    "docs_per_minute": 17.50662564142622,
+    "mean_attempts": 1.1166666666666667,
+    "field_accuracy_digital": 1.0,
+    "field_accuracy_scan": 0.027777777777777776
+  },
+  "documents": [
+    {
+      "file": "inv_000.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_000.pdf",
+      "sha256": "3ebd3ef4fb1265a3361944accf2e62ee0529594952fdb4cf5a2f571c2075bc91",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 8.05,
+      "invoice": {
+        "invoice_number": "INV-2026-1000",
+        "vendor": "Acme Industrial Supply Inc",
+        "invoice_date": "2026-04-03",
+        "currency": "INR",
+        "po_number": "PO-3028",
+        "line_items": [
+          {
+            "description": "Cable tie pack",
+            "quantity": "35",
+            "unit_price": "63.18",
+            "line_total": "2211.3"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "24",
+            "unit_price": "383.43",
+            "line_total": "9202.32"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "4",
+            "unit_price": "334.05",
+            "line_total": "1336.2"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "14",
+            "unit_price": "26.07",
+            "line_total": "364.98"
+          }
+        ],
+        "subtotal": "13114.8",
+        "tax": "0.0",
+        "total": "13114.8"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_001.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_001.pdf",
+      "sha256": "714c4df125314398ec897b74b92af03c2c9550d7173af723105098c885ff6fe6",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.761,
+      "invoice": {
+        "invoice_number": "INV-2026-1001",
+        "vendor": "Acme Industrial Supply Inc",
+        "invoice_date": "2026-10-02",
+        "currency": "INR",
+        "po_number": "PO-9711",
+        "line_items": [
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "36",
+            "unit_price": "88.77",
+            "line_total": "3195.72"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "19",
+            "unit_price": "276.18",
+            "line_total": "5247.42"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "10",
+            "unit_price": "355.84",
+            "line_total": "3558.4"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "8",
+            "unit_price": "375.65",
+            "line_total": "3005.2"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "20",
+            "unit_price": "368.67",
+            "line_total": "7373.4"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "12",
+            "unit_price": "69.03",
+            "line_total": "828.36"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "38",
+            "unit_price": "375.84",
+            "line_total": "14281.92"
+          }
+        ],
+        "subtotal": "37490.42",
+        "tax": "1874.52",
+        "total": "39364.94"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_002.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_002.pdf",
+      "sha256": "bf07baea4d5eb89127bcea3ddd360ca571f264453465a01e8aa978dedefc10d8",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.023,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_003.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_003.pdf",
+      "sha256": "327592fd9e5fa3aed27082ffdbd658a638be4a3f2b1f194afcaacae334edad8b",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.284,
+      "invoice": {
+        "invoice_number": "INV-2026-1003",
+        "vendor": "Lumen Electric Ltd",
+        "invoice_date": "2026-10-26",
+        "currency": "GBP",
+        "po_number": "PO-2533",
+        "line_items": [
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "27",
+            "unit_price": "27.19",
+            "line_total": "734.13"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "5",
+            "unit_price": "367.24",
+            "line_total": "1836.2"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "37",
+            "unit_price": "207.11",
+            "line_total": "7663.07"
+          }
+        ],
+        "subtotal": "10233.4",
+        "tax": "818.67",
+        "total": "11052.07"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_004.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_004.pdf",
+      "sha256": "dc3d4e58e546c8b10bf692afdfa076aebe6fb40b4df86d9e4482644126150d37",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.566,
+      "invoice": {
+        "invoice_number": "INV-2026-1004",
+        "vendor": "Lumen Electric Ltd",
+        "invoice_date": "2026-01-07",
+        "currency": "EUR",
+        "po_number": "PO-5056",
+        "line_items": [
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "37",
+            "unit_price": "447.95",
+            "line_total": "16574.15"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "29",
+            "unit_price": "188.01",
+            "line_total": "5452.29"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "25",
+            "unit_price": "439.7",
+            "line_total": "10992.5"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "23",
+            "unit_price": "16.28",
+            "line_total": "374.44"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "30",
+            "unit_price": "234.45",
+            "line_total": "7033.5"
+          }
+        ],
+        "subtotal": "40426.88",
+        "tax": "2021.34",
+        "total": "42448.22"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_005.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_005.pdf",
+      "sha256": "ca7a54d5f4392523aea97588c44c52a18a1d26ffcb65069c1833ab9389266934",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_006.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_006.pdf",
+      "sha256": "c89be3068737f420d24cfa85537bcf53972007c6bcfdb88cc3dccbf0a12ce14b",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.008,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_007.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_007.pdf",
+      "sha256": "acf0cdc18adabd496a869026e0043a0c792287a956357124fae1d3f37361bd84",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.993,
+      "invoice": {
+        "invoice_number": "INV-2026-1007",
+        "vendor": "Sunrise Packaging Co",
+        "invoice_date": "2026-02-05",
+        "currency": "USD",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Steel bracket",
+            "quantity": "14",
+            "unit_price": "403.93",
+            "line_total": "5655.02"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "25",
+            "unit_price": "98.85",
+            "line_total": "2471.25"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "17",
+            "unit_price": "229.16",
+            "line_total": "3895.72"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "39",
+            "unit_price": "240.15",
+            "line_total": "9365.85"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "31",
+            "unit_price": "82.0",
+            "line_total": "2542.0"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "8",
+            "unit_price": "321.36",
+            "line_total": "2570.88"
+          }
+        ],
+        "subtotal": "26500.72",
+        "tax": "4770.13",
+        "total": "31270.85"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_008.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_008.pdf",
+      "sha256": "01f81448c0cf2bf956350a1e523a8439c1a070582e7bb177598a7343afdcb524",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.478,
+      "invoice": {
+        "invoice_number": "INV-2026-1008",
+        "vendor": "Blue Harbor Logistics LLC",
+        "invoice_date": "2026-06-25",
+        "currency": "USD",
+        "po_number": "PO-9236",
+        "line_items": [
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "34",
+            "unit_price": "238.57",
+            "line_total": "8111.38"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "10",
+            "unit_price": "453.74",
+            "line_total": "4537.4"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "35",
+            "unit_price": "19.22",
+            "line_total": "672.7"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "34",
+            "unit_price": "196.85",
+            "line_total": "6692.9"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "6",
+            "unit_price": "457.75",
+            "line_total": "2746.5"
+          }
+        ],
+        "subtotal": "22760.88",
+        "tax": "1820.87",
+        "total": "24581.75"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_009.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_009.pdf",
+      "sha256": "7e21830249270ca506cdf7bf52f56d08a1f87329a9b3628a7e769dbe12657d0d",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.307,
+      "invoice": {
+        "invoice_number": "INV-2026-1009",
+        "vendor": "Sunrise Packaging Co",
+        "invoice_date": "2026-08-09",
+        "currency": "USD",
+        "po_number": "PO-6640",
+        "line_items": [
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "26",
+            "unit_price": "150.09",
+            "line_total": "3902.34"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "13",
+            "unit_price": "340.73",
+            "line_total": "4429.49"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "32",
+            "unit_price": "234.52",
+            "line_total": "7504.64"
+          }
+        ],
+        "subtotal": "15836.47",
+        "tax": "0.0",
+        "total": "15836.47"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_010.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_010.pdf",
+      "sha256": "6c3d165ff7c94b88601481ed11422947650b0e0dc2425d08805a6b3435ab4cb7",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.741,
+      "invoice": {
+        "invoice_number": "INV-2026-1010",
+        "vendor": "Blue Harbor Logistics LLC",
+        "invoice_date": "2026-07-26",
+        "currency": "EUR",
+        "po_number": "PO-7485",
+        "line_items": [
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "13",
+            "unit_price": "222.83",
+            "line_total": "2896.79"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "14",
+            "unit_price": "317.81",
+            "line_total": "4449.34"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "40",
+            "unit_price": "401.44",
+            "line_total": "16057.6"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "1",
+            "unit_price": "315.72",
+            "line_total": "315.72"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "23",
+            "unit_price": "422.98",
+            "line_total": "9728.54"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "6",
+            "unit_price": "434.42",
+            "line_total": "2606.52"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "8",
+            "unit_price": "256.13",
+            "line_total": "2049.04"
+          }
+        ],
+        "subtotal": "38103.55",
+        "tax": "1905.18",
+        "total": "40008.73"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_011.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_011.pdf",
+      "sha256": "a85928d4edd2b257d01e5fe69a206e6a50db7e1f8141e2a2859cf73a773e0501",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.007,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_012.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_012.pdf",
+      "sha256": "ebcd2434f9c7a4a4a44dbcb0b64f8c382e656b81c7715998d1461488234f14dd",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.23,
+      "invoice": {
+        "invoice_number": "INV-2026-1012",
+        "vendor": "Orbit Office Supplies Pvt Ltd",
+        "invoice_date": "2026-08-22",
+        "currency": "INR",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "LED panel 40W",
+            "quantity": "38",
+            "unit_price": "215.14",
+            "line_total": "8175.32"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "17",
+            "unit_price": "358.24",
+            "line_total": "6090.08"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "27",
+            "unit_price": "87.4",
+            "line_total": "2359.8"
+          }
+        ],
+        "subtotal": "16625.2",
+        "tax": "0.0",
+        "total": "16625.2"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_013.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_013.pdf",
+      "sha256": "033619619133f92db61ca5298b1c6ba4b499e05d51c193bb395b589b0e2aa837",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.008,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_014.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_014.pdf",
+      "sha256": "254b254da093a7ac688434c9c6cf0daf62f0ef21e945d87bb9df3f68bf75dd8d",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.173,
+      "invoice": {
+        "invoice_number": "INV-2026-1014",
+        "vendor": "Sunrise Packaging Co",
+        "invoice_date": "2026-09-07",
+        "currency": "GBP",
+        "po_number": "PO-2992",
+        "line_items": [
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "40",
+            "unit_price": "332.81",
+            "line_total": "13312.4"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "39",
+            "unit_price": "337.15",
+            "line_total": "13148.85"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "13",
+            "unit_price": "455.48",
+            "line_total": "5921.24"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "18",
+            "unit_price": "297.94",
+            "line_total": "5362.92"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "33",
+            "unit_price": "350.99",
+            "line_total": "11582.67"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "31",
+            "unit_price": "334.26",
+            "line_total": "10362.06"
+          }
+        ],
+        "subtotal": "59690.14",
+        "tax": "2984.51",
+        "total": "62674.65"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_015.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_015.pdf",
+      "sha256": "8d099def8a47658774feef71de2ed68310582e49980c70b369e1635a6a06d393",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.007,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_016.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_016.pdf",
+      "sha256": "76189b280b887178d7c7f6d438c119deb705462c7e3e4cce2adf5a4e74ad4f31",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.282,
+      "invoice": {
+        "invoice_number": "INV-2026-1016",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-06-18",
+        "currency": "GBP",
+        "po_number": "PO-1296",
+        "line_items": [
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "26",
+            "unit_price": "223.74",
+            "line_total": "5817.24"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "27",
+            "unit_price": "129.78",
+            "line_total": "3504.06"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "23",
+            "unit_price": "210.24",
+            "line_total": "4835.52"
+          }
+        ],
+        "subtotal": "14156.82",
+        "tax": "0.0",
+        "total": "14156.82"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_017.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_017.pdf",
+      "sha256": "70e1c2036588fd152668fedd4e264c0ef8a37880cb5c1aafc1226fd2ba50865b",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.049,
+      "invoice": {
+        "invoice_number": "INV-2026-1017",
+        "vendor": "Lumen Electric Ltd",
+        "invoice_date": "2026-12-11",
+        "currency": "USD",
+        "po_number": "PO-4003",
+        "line_items": [
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "15",
+            "unit_price": "70.16",
+            "line_total": "1052.4"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "6",
+            "unit_price": "175.54",
+            "line_total": "1053.24"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "18",
+            "unit_price": "27.44",
+            "line_total": "493.92"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "12",
+            "unit_price": "178.73",
+            "line_total": "2144.76"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "9",
+            "unit_price": "278.22",
+            "line_total": "2503.98"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "17",
+            "unit_price": "267.54",
+            "line_total": "4548.18"
+          }
+        ],
+        "subtotal": "11796.48",
+        "tax": "589.82",
+        "total": "12386.3"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_018.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_018.pdf",
+      "sha256": "8af8222c969d50bebd2a2c0891fd92b7fbfbafb841ed8f1a676f57a296cd0766",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 5.159,
+      "invoice": {
+        "invoice_number": "INV-2026-1018",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-06-18",
+        "currency": "GBP",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "LED panel 40W",
+            "quantity": "6",
+            "unit_price": "172.25",
+            "line_total": "1038.19"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "6",
+            "unit_price": "400.07",
+            "line_total": "2400.42"
+          }
+        ],
+        "subtotal": "3433.92",
+        "tax": "171.7",
+        "total": "3605.62"
+      },
+      "audit_issues": [
+        "LINE_MISMATCH: Line 1 ('LED panel 40W'): quantity 6 x unit price 172.25 = 1033.50, but line total is 1038.19.",
+        "SUBTOTAL_MISMATCH: Line totals add up to 3438.61, but subtotal is 3433.92."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_019.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_019.pdf",
+      "sha256": "f28bf36d4d89b4d139516d0dac857733889db6c652360f454bd368f36f006e43",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.225,
+      "invoice": {
+        "invoice_number": "INV-2026-1019",
+        "vendor": "Kestrel Components GmbH",
+        "invoice_date": "2026-05-15",
+        "currency": "INR",
+        "po_number": "PO-5432",
+        "line_items": [
+          {
+            "description": "Hex bolt M8",
+            "quantity": "8",
+            "unit_price": "107.3",
+            "line_total": "858.4"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "17",
+            "unit_price": "34.51",
+            "line_total": "586.67"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "12",
+            "unit_price": "133.73",
+            "line_total": "1604.76"
+          }
+        ],
+        "subtotal": "3049.83",
+        "tax": "243.99",
+        "total": "3293.82"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_020.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_020.pdf",
+      "sha256": "f5fb4b00827db897b9ecbe3a92e51f896f3df9d423215614822c09d2cfda9357",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 2.678,
+      "invoice": {
+        "invoice_number": "INV-2026-1020",
+        "vendor": "Kestrel Components GmbH",
+        "invoice_date": "2026-08-04",
+        "currency": "GBP",
+        "po_number": "PO-9944",
+        "line_items": [
+          {
+            "description": "LED panel 40W",
+            "quantity": "1",
+            "unit_price": "13.58",
+            "line_total": "13.58"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "33",
+            "unit_price": "362.63",
+            "line_total": "11966.79"
+          }
+        ],
+        "subtotal": "11980.37",
+        "tax": "599.02",
+        "total": "12579.39"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_021.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_021.pdf",
+      "sha256": "2575552ccd32412bb5e4eaf38e35f87361ca14094b116736b4f1c3072e128bdc",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.402,
+      "invoice": {
+        "invoice_number": "INV-2026-1021",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-02-22",
+        "currency": "GBP",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Shipping carton L",
+            "quantity": "13",
+            "unit_price": "464.65",
+            "line_total": "6040.45"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "9",
+            "unit_price": "266.72",
+            "line_total": "2400.48"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "23",
+            "unit_price": "37.14",
+            "line_total": "854.22"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "9",
+            "unit_price": "10.84",
+            "line_total": "97.56"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "5",
+            "unit_price": "411.39",
+            "line_total": "2056.95"
+          }
+        ],
+        "subtotal": "11449.66",
+        "tax": "915.97",
+        "total": "12365.63"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_022.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_022.pdf",
+      "sha256": "da0ca511fa89afaf34b08f02feda40ecd0f8db6d91a7c6066c9e74ad869e6333",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_023.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_023.pdf",
+      "sha256": "2817c62b986bb02cfc64c1da5126a782af7bdc0bc51c8fe664ab5dc2b2582be0",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 2.773,
+      "invoice": {
+        "invoice_number": "INV-2026-1023",
+        "vendor": "Acme Industrial Supply Inc",
+        "invoice_date": "2026-05-27",
+        "currency": "USD",
+        "po_number": "PO-1682",
+        "line_items": [
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "33",
+            "unit_price": "431.42",
+            "line_total": "14236.86"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "13",
+            "unit_price": "164.14",
+            "line_total": "2133.82"
+          }
+        ],
+        "subtotal": "16370.68",
+        "tax": "3274.14",
+        "total": "19644.82"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_024.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_024.pdf",
+      "sha256": "4b78358311fd03ab9790d6ab5ca1d153b92747f0e6c0dc02cb882c06921aa0e2",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_025.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_025.pdf",
+      "sha256": "08125439dbd2983368f66a5dacc7b0ca3d567d7254afaeae04589c5a8d52fd60",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.989,
+      "invoice": {
+        "invoice_number": "INV-2026-1025",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-08-26",
+        "currency": "USD",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "3",
+            "unit_price": "88.72",
+            "line_total": "266.16"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "24",
+            "unit_price": "70.25",
+            "line_total": "1686.0"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "25",
+            "unit_price": "297.32",
+            "line_total": "7433.0"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "36",
+            "unit_price": "34.77",
+            "line_total": "1251.72"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "2",
+            "unit_price": "411.9",
+            "line_total": "823.8"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "35",
+            "unit_price": "447.58",
+            "line_total": "15665.3"
+          }
+        ],
+        "subtotal": "27125.98",
+        "tax": "1356.3",
+        "total": "28482.28"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_026.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_026.pdf",
+      "sha256": "95fa7dc8b7038a03df10aadfa39bcaa4e8c4faf738adab20d8df776b003d3d73",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.131,
+      "invoice": {
+        "invoice_number": "INV-2026-1026",
+        "vendor": "Kestrel Components GmbH",
+        "invoice_date": "2026-02-20",
+        "currency": "USD",
+        "po_number": "PO-5987",
+        "line_items": [
+          {
+            "description": "Steel bracket",
+            "quantity": "5",
+            "unit_price": "175.53",
+            "line_total": "877.65"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "16",
+            "unit_price": "479.47",
+            "line_total": "7671.52"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "14",
+            "unit_price": "152.71",
+            "line_total": "2137.94"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "30",
+            "unit_price": "325.21",
+            "line_total": "9756.3"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "25",
+            "unit_price": "51.79",
+            "line_total": "1294.75"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "31",
+            "unit_price": "449.56",
+            "line_total": "13936.36"
+          }
+        ],
+        "subtotal": "35674.52",
+        "tax": "2853.96",
+        "total": "38528.48"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_027.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_027.pdf",
+      "sha256": "e798f05e76dc3aa0f73ad35ed562f9c05f6ac56c2747acee08598617c3899095",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.259,
+      "invoice": {
+        "invoice_number": "INV-2026-1027",
+        "vendor": "Sunrise Packaging Co",
+        "invoice_date": "2026-08-15",
+        "currency": "GBP",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Hex bolt M8",
+            "quantity": "32",
+            "unit_price": "177.64",
+            "line_total": "5684.48"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "7",
+            "unit_price": "455.13",
+            "line_total": "3185.91"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "14",
+            "unit_price": "444.33",
+            "line_total": "6220.62"
+          }
+        ],
+        "subtotal": "15091.01",
+        "tax": "2716.38",
+        "total": "17807.39"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_028.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_028.pdf",
+      "sha256": "5b0d5562ce0752d4c5c29b1b8110ebbf9f2daac0636f0d0f69e797a4ddb6962e",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.097,
+      "invoice": {
+        "invoice_number": "INV-2026-1028",
+        "vendor": "Orbit Office Supplies Pvt Ltd",
+        "invoice_date": "2026-03-20",
+        "currency": "INR",
+        "po_number": "PO-2846",
+        "line_items": [
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "30",
+            "unit_price": "51.61",
+            "line_total": "1548.3"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "33",
+            "unit_price": "296.05",
+            "line_total": "9769.65"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "18",
+            "unit_price": "255.02",
+            "line_total": "4590.36"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "14",
+            "unit_price": "139.59",
+            "line_total": "1954.26"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "5",
+            "unit_price": "382.57",
+            "line_total": "1912.85"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "6",
+            "unit_price": "94.39",
+            "line_total": "566.34"
+          }
+        ],
+        "subtotal": "20341.76",
+        "tax": "4068.35",
+        "total": "24410.11"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_029.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_029.pdf",
+      "sha256": "6330e3171c962cbb316a45cdf751deeb39503c8a174b3f213f648bcaa280450d",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.007,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_030.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_030.pdf",
+      "sha256": "677323e2cc1afba05430ab2c54820b113fbd1445d9aaa40f8686f581ed01fa56",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 8.914,
+      "invoice": {
+        "invoice_number": "INV-2026-1030",
+        "vendor": "Blue Harbor Logistics LLC",
+        "invoice_date": "2026-04-09",
+        "currency": "GBP",
+        "po_number": "PO-4110",
+        "line_items": [
+          {
+            "description": "Steel bracket",
+            "quantity": "24",
+            "unit_price": "44.08",
+            "line_total": "1060.89"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "26",
+            "unit_price": "257.19",
+            "line_total": "6686.94"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "38",
+            "unit_price": "51.56",
+            "line_total": "1959.28"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "24",
+            "unit_price": "282.02",
+            "line_total": "6768.48"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "18",
+            "unit_price": "33.13",
+            "line_total": "596.34"
+          }
+        ],
+        "subtotal": "17068.96",
+        "tax": "1365.52",
+        "total": "18434.48"
+      },
+      "audit_issues": [
+        "LINE_MISMATCH: Line 1 ('Steel bracket'): quantity 24 x unit price 44.08 = 1057.92, but line total is 1060.89.",
+        "SUBTOTAL_MISMATCH: Line totals add up to 17071.93, but subtotal is 17068.96."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_031.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_031.pdf",
+      "sha256": "69707937cc3d1e061e7ee3e6e8034abe98ae703edaa6023b791fcd6f647830dc",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.445,
+      "invoice": {
+        "invoice_number": "INV-2026-1031",
+        "vendor": "Granite Hardware Corp",
+        "invoice_date": "2026-06-10",
+        "currency": "EUR",
+        "po_number": "PO-5262",
+        "line_items": [
+          {
+            "description": "Hex bolt M8",
+            "quantity": "6",
+            "unit_price": "33.92",
+            "line_total": "203.52"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "27",
+            "unit_price": "296.97",
+            "line_total": "8018.19"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "40",
+            "unit_price": "92.31",
+            "line_total": "3692.4"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "19",
+            "unit_price": "319.72",
+            "line_total": "6074.68"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "4",
+            "unit_price": "362.01",
+            "line_total": "1448.04"
+          }
+        ],
+        "subtotal": "19436.83",
+        "tax": "971.84",
+        "total": "20408.67"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_032.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_032.pdf",
+      "sha256": "e4ebc6083420f5c4637aa0faaf33960e6631015bb2395f8f1b4d932fc6329a50",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.206,
+      "invoice": {
+        "invoice_number": "INV-2026-1032",
+        "vendor": "Lumen Electric Ltd",
+        "invoice_date": "2026-09-08",
+        "currency": "GBP",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "LED panel 40W",
+            "quantity": "26",
+            "unit_price": "79.97",
+            "line_total": "2079.22"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "11",
+            "unit_price": "423.03",
+            "line_total": "4653.33"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "11",
+            "unit_price": "50.76",
+            "line_total": "558.36"
+          }
+        ],
+        "subtotal": "7290.91",
+        "tax": "364.55",
+        "total": "7655.46"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_033.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_033.pdf",
+      "sha256": "f8f6137ee13e88871009bc3a5c3e04cca4461f2bf0948598b3809547c373d106",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.487,
+      "invoice": {
+        "invoice_number": "INV-2026-1033",
+        "vendor": "Granite Hardware Corp",
+        "invoice_date": "2026-07-14",
+        "currency": "INR",
+        "po_number": "PO-5427",
+        "line_items": [
+          {
+            "description": "Thermal label roll",
+            "quantity": "6",
+            "unit_price": "115.98",
+            "line_total": "695.88"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "22",
+            "unit_price": "365.79",
+            "line_total": "8047.38"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "6",
+            "unit_price": "210.74",
+            "line_total": "1264.44"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "16",
+            "unit_price": "242.87",
+            "line_total": "3885.92"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "17",
+            "unit_price": "374.8",
+            "line_total": "6371.6"
+          }
+        ],
+        "subtotal": "20265.22",
+        "tax": "1013.26",
+        "total": "21278.48"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_034.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_034.pdf",
+      "sha256": "4753be93672a34e966fdaa806f5c858c8112bcf3623383e8de8fd445a2ebb864",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 2.793,
+      "invoice": {
+        "invoice_number": "INV-2026-1034",
+        "vendor": "Kestrel Components GmbH",
+        "invoice_date": "2026-02-09",
+        "currency": "USD",
+        "po_number": "PO-8304",
+        "line_items": [
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "37",
+            "unit_price": "237.52",
+            "line_total": "8788.24"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "9",
+            "unit_price": "451.57",
+            "line_total": "4064.13"
+          }
+        ],
+        "subtotal": "12852.37",
+        "tax": "2570.47",
+        "total": "15422.84"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_035.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_035.pdf",
+      "sha256": "e56f4ffe321f007d1316df3893c78f6cc8e2f4cd63da7f0a12da4c11fbeec83f",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.906,
+      "invoice": {
+        "invoice_number": "INV-2026-1035",
+        "vendor": "Acme Industrial Supply Inc",
+        "invoice_date": "2026-04-05",
+        "currency": "USD",
+        "po_number": "PO-2784",
+        "line_items": [
+          {
+            "description": "Hex bolt M8",
+            "quantity": "31",
+            "unit_price": "386.31",
+            "line_total": "11975.61"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "32",
+            "unit_price": "1.61",
+            "line_total": "51.52"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "5",
+            "unit_price": "258.08",
+            "line_total": "1290.4"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "34",
+            "unit_price": "308.3",
+            "line_total": "10482.2"
+          }
+        ],
+        "subtotal": "23799.73",
+        "tax": "4283.95",
+        "total": "28083.68"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_036.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_036.pdf",
+      "sha256": "2f47ce2f70f8a09b6988264c540fb6221c233da9749c65f0d25a4433330ab0f4",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_037.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_037.pdf",
+      "sha256": "d0964115fe21cebd6b0e70140e75a7bcbf3d5d8535060be11779b1e913b62549",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.008,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_038.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_038.pdf",
+      "sha256": "bdc55986b6b3f5799da3dc59e3be119bbd9ccb7e8953e134a78293df90098e42",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_039.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_039.pdf",
+      "sha256": "bd04e8bf1b8032a869882db15ea1392a497e07944d291b19b709d7bcd3ff6774",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 2.519,
+      "invoice": {
+        "invoice_number": "INV-2026-1039",
+        "vendor": "Lumen Electric Ltd",
+        "invoice_date": "2026-12-11",
+        "currency": "USD",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "39",
+            "unit_price": "94.5",
+            "line_total": "3685.5"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "27",
+            "unit_price": "35.47",
+            "line_total": "957.69"
+          }
+        ],
+        "subtotal": "4643.19",
+        "tax": "0.0",
+        "total": "4643.19"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_040.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_040.pdf",
+      "sha256": "728551a076a9f7a93aa1cd2101ba5f8080d8108922e4c7dc2efdf5aeb60c3d21",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 7.67,
+      "invoice": {
+        "invoice_number": "INV-2026-1040",
+        "vendor": "Acme Industrial Supply Inc",
+        "invoice_date": "2026-09-25",
+        "currency": "USD",
+        "po_number": "PO-6057",
+        "line_items": [
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "3",
+            "unit_price": "205.85",
+            "line_total": "617.55"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "25",
+            "unit_price": "246.52",
+            "line_total": "6163.0"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "22",
+            "unit_price": "291.45",
+            "line_total": "6411.9"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "11",
+            "unit_price": "72.9",
+            "line_total": "801.9"
+          }
+        ],
+        "subtotal": "13994.35",
+        "tax": "0.0",
+        "total": "13998.7"
+      },
+      "audit_issues": [
+        "TOTAL_MISMATCH: Subtotal 13994.35 + tax 0.0 = 13994.35, but total is 13998.7."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_041.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_041.pdf",
+      "sha256": "a3917f957096786bfc52cdbb2a8cab78a835335f594f183e426d91ad0d18778c",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 8.848,
+      "invoice": {
+        "invoice_number": "INV-2026-1041",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-05-07",
+        "currency": "USD",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Steel bracket",
+            "quantity": "35",
+            "unit_price": "294.01",
+            "line_total": "10290.35"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "13",
+            "unit_price": "213.38",
+            "line_total": "2773.94"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "24",
+            "unit_price": "312.49",
+            "line_total": "7499.76"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "2",
+            "unit_price": "415.46",
+            "line_total": "830.92"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "27",
+            "unit_price": "164.03",
+            "line_total": "4428.81"
+          }
+        ],
+        "subtotal": "25823.78",
+        "tax": "4648.28",
+        "total": "30472.75"
+      },
+      "audit_issues": [
+        "TOTAL_MISMATCH: Subtotal 25823.78 + tax 4648.28 = 30472.06, but total is 30472.75."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_042.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_042.pdf",
+      "sha256": "e07084e973a8c5a69debe8bfe500943a2e928c5419dc4f50809627d1bc57b301",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.007,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_043.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_043.pdf",
+      "sha256": "54a1d9d61b03eeca24bbf667a62bc9322f034718b6cb1bce0c8709bcf8cc137d",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_044.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_044.pdf",
+      "sha256": "33de42bf673c2c0d2d1190c75fa380a4715c0c4ae4816cd1c0aaaf2c8a7240e8",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.811,
+      "invoice": {
+        "invoice_number": "INV-2026-1044",
+        "vendor": "Blue Harbor Logistics LLC",
+        "invoice_date": "2026-05-19",
+        "currency": "USD",
+        "po_number": "PO-7489",
+        "line_items": [
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "16",
+            "unit_price": "354.45",
+            "line_total": "5671.2"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "8",
+            "unit_price": "194.12",
+            "line_total": "1552.96"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "19",
+            "unit_price": "184.6",
+            "line_total": "3507.4"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "37",
+            "unit_price": "176.91",
+            "line_total": "6545.67"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "24",
+            "unit_price": "167.99",
+            "line_total": "4031.76"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "17",
+            "unit_price": "132.04",
+            "line_total": "2244.68"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "29",
+            "unit_price": "163.65",
+            "line_total": "4745.85"
+          }
+        ],
+        "subtotal": "28299.52",
+        "tax": "1414.98",
+        "total": "29714.5"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_045.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_045.pdf",
+      "sha256": "5197e1969fe8a2ba68fc26116804d2d337cebf3c0bc89333a61eb9db2c04b25b",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.007,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_046.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_046.pdf",
+      "sha256": "fc98dd5f463b21580e457126e2177692c013e7a2f8ecd8666448ec59d94d55ca",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.277,
+      "invoice": {
+        "invoice_number": "INV-2026-1046",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-02-21",
+        "currency": "INR",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "5",
+            "unit_price": "245.44",
+            "line_total": "1227.2"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "33",
+            "unit_price": "117.99",
+            "line_total": "3893.67"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "29",
+            "unit_price": "396.7",
+            "line_total": "11504.3"
+          }
+        ],
+        "subtotal": "16625.17",
+        "tax": "1330.01",
+        "total": "17955.18"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_047.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_047.pdf",
+      "sha256": "6f266a78d59b3c9a9062ae46861e14c27ce4c8b6cb0a4d9f8f2b068f01334f26",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.007,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_048.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_048.pdf",
+      "sha256": "a1746420c1a3111e90de31d534cca8ada929ec8d05f2d328770fe7bd6e562b55",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 5.363,
+      "invoice": {
+        "invoice_number": "INV-2026-1048",
+        "vendor": "Blue Harbor Logistics LLC",
+        "invoice_date": "2026-11-18",
+        "currency": "USD",
+        "po_number": "PO-7517",
+        "line_items": [
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "32",
+            "unit_price": "360.66",
+            "line_total": "11541.12"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "31",
+            "unit_price": "42.96",
+            "line_total": "1331.76"
+          }
+        ],
+        "subtotal": "12872.88",
+        "tax": "2317.12",
+        "total": "15195.68"
+      },
+      "audit_issues": [
+        "TOTAL_MISMATCH: Subtotal 12872.88 + tax 2317.12 = 15190.00, but total is 15195.68."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_049.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_049.pdf",
+      "sha256": "f627bb72a121e4796f78b5e8d07262e5006f46762e8f46d10692815581073d44",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.646,
+      "invoice": {
+        "invoice_number": "INV-2026-1049",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-07-06",
+        "currency": "GBP",
+        "po_number": "PO-2482",
+        "line_items": [
+          {
+            "description": "LED panel 40W",
+            "quantity": "20",
+            "unit_price": "372.77",
+            "line_total": "7455.4"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "23",
+            "unit_price": "272.87",
+            "line_total": "6276.01"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "27",
+            "unit_price": "13.43",
+            "line_total": "362.61"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "24",
+            "unit_price": "423.86",
+            "line_total": "10172.64"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "13",
+            "unit_price": "257.56",
+            "line_total": "3348.28"
+          }
+        ],
+        "subtotal": "27614.94",
+        "tax": "4970.69",
+        "total": "32585.63"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_050.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_050.pdf",
+      "sha256": "79f74e76a9d43df3e3525e1802e68c75d700bd96e38768dcf1e3bbb5f87bd3af",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.986,
+      "invoice": {
+        "invoice_number": "INV-2026-1050",
+        "vendor": "Blue Harbor Logistics LLC",
+        "invoice_date": "2026-03-12",
+        "currency": "EUR",
+        "po_number": "PO-3814",
+        "line_items": [
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "4",
+            "unit_price": "362.96",
+            "line_total": "1451.84"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "10",
+            "unit_price": "421.36",
+            "line_total": "4213.6"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "26",
+            "unit_price": "59.84",
+            "line_total": "1555.84"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "37",
+            "unit_price": "409.26",
+            "line_total": "15142.62"
+          }
+        ],
+        "subtotal": "22363.9",
+        "tax": "1789.11",
+        "total": "24153.01"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_051.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_051.pdf",
+      "sha256": "0d5f0ae2168ce42a6c1ecc89c6f8ad26cd3debcd2f20655a512ffd0eb3109992",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 2.702,
+      "invoice": {
+        "invoice_number": "INV-2026-1051",
+        "vendor": "Granite Hardware Corp",
+        "invoice_date": "2026-02-23",
+        "currency": "INR",
+        "po_number": "PO-3625",
+        "line_items": [
+          {
+            "description": "Thermal label roll",
+            "quantity": "13",
+            "unit_price": "199.16",
+            "line_total": "2589.08"
+          },
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "9",
+            "unit_price": "30.0",
+            "line_total": "270.0"
+          }
+        ],
+        "subtotal": "2859.08",
+        "tax": "514.63",
+        "total": "3373.71"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_052.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_052.pdf",
+      "sha256": "05ad3beaf68cf4e74f7e53c858fdb22b2a3781fe711deec182c7ddefb7594c3f",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.006,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_053.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_053.pdf",
+      "sha256": "35d562e110cedd8e1d1e13aa24f112cda842e03714b895cede2720744ca1044e",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 11.521,
+      "invoice": {
+        "invoice_number": "INV-2026-1053",
+        "vendor": "Lumen Electric Ltd",
+        "invoice_date": "2026-04-15",
+        "currency": "INR",
+        "po_number": null,
+        "line_items": [
+          {
+            "description": "Hex bolt M8",
+            "quantity": "36",
+            "unit_price": "412.43",
+            "line_total": "14852.54"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "20",
+            "unit_price": "426.84",
+            "line_total": "8536.8"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "27",
+            "unit_price": "203.48",
+            "line_total": "5493.96"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "38",
+            "unit_price": "164.85",
+            "line_total": "6264.3"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "28",
+            "unit_price": "256.57",
+            "line_total": "7183.96"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "24",
+            "unit_price": "294.3",
+            "line_total": "7063.2"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "33",
+            "unit_price": "288.77",
+            "line_total": "9529.41"
+          }
+        ],
+        "subtotal": "58919.11",
+        "tax": "2945.96",
+        "total": "61865.07"
+      },
+      "audit_issues": [
+        "LINE_MISMATCH: Line 1 ('Hex bolt M8'): quantity 36 x unit price 412.43 = 14847.48, but line total is 14852.54.",
+        "SUBTOTAL_MISMATCH: Line totals add up to 58924.17, but subtotal is 58919.11."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_054.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_054.pdf",
+      "sha256": "df2e1508bf95641f79936573135f402ff42fd29976e82e180d2289ab40ca1aee",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 3.551,
+      "invoice": {
+        "invoice_number": "INV-2026-1054",
+        "vendor": "Northwind Traders Ltd",
+        "invoice_date": "2026-01-21",
+        "currency": "USD",
+        "po_number": "PO-6140",
+        "line_items": [
+          {
+            "description": "Copper fitting 22mm",
+            "quantity": "5",
+            "unit_price": "85.68",
+            "line_total": "428.4"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "23",
+            "unit_price": "283.69",
+            "line_total": "6524.87"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "24",
+            "unit_price": "61.6",
+            "line_total": "1478.4"
+          }
+        ],
+        "subtotal": "8431.67",
+        "tax": "1517.7",
+        "total": "9949.37"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_055.pdf",
+      "variant": "scan",
+      "source": "data\\synthetic\\inv_055.pdf",
+      "sha256": "b599b2f683884929524d0b3813c0b19bed67e1d07594228a259a27d4eb42dffc",
+      "status": "failed",
+      "attempts": 1,
+      "elapsed_s": 0.008,
+      "invoice": null,
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": [
+        "extractor error: Client error '400 Bad Request' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+      ]
+    },
+    {
+      "file": "inv_056.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_056.pdf",
+      "sha256": "439f91a7fb28c04587066537b48497836163e97ca330ebf10cb0e64646549347",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.096,
+      "invoice": {
+        "invoice_number": "INV-2026-1056",
+        "vendor": "Orbit Office Supplies Pvt Ltd",
+        "invoice_date": "2026-08-18",
+        "currency": "INR",
+        "po_number": "PO-2713",
+        "line_items": [
+          {
+            "description": "Shipping carton L",
+            "quantity": "12",
+            "unit_price": "265.91",
+            "line_total": "3190.92"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "11",
+            "unit_price": "418.68",
+            "line_total": "4605.48"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "18",
+            "unit_price": "446.93",
+            "line_total": "8044.74"
+          },
+          {
+            "description": "Cordless drill bit set",
+            "quantity": "21",
+            "unit_price": "248.46",
+            "line_total": "5217.66"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "11",
+            "unit_price": "174.73",
+            "line_total": "1922.03"
+          },
+          {
+            "description": "Steel bracket",
+            "quantity": "8",
+            "unit_price": "349.31",
+            "line_total": "2794.48"
+          }
+        ],
+        "subtotal": "25775.31",
+        "tax": "0.0",
+        "total": "25775.31"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_057.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_057.pdf",
+      "sha256": "b0aed7efb8fd2f07d3c2346c1506b4300dfdc543e4c1348eab890a078d3ce7c3",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 5.141,
+      "invoice": {
+        "invoice_number": "INV-2026-1057",
+        "vendor": "Orbit Office Supplies Pvt Ltd",
+        "invoice_date": "2026-12-01",
+        "currency": "USD",
+        "po_number": "PO-5767",
+        "line_items": [
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "37",
+            "unit_price": "97.31",
+            "line_total": "3600.47"
+          },
+          {
+            "description": "Thermal label roll",
+            "quantity": "24",
+            "unit_price": "218.31",
+            "line_total": "5239.44"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "6",
+            "unit_price": "291.35",
+            "line_total": "1748.1"
+          },
+          {
+            "description": "LED panel 40W",
+            "quantity": "15",
+            "unit_price": "117.33",
+            "line_total": "1759.95"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "40",
+            "unit_price": "33.14",
+            "line_total": "1325.6"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "19",
+            "unit_price": "339.73",
+            "line_total": "6454.87"
+          }
+        ],
+        "subtotal": "20128.43",
+        "tax": "1610.27",
+        "total": "21738.7"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_058.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_058.pdf",
+      "sha256": "04e08349ffc59d155600a7c23c725f7d0d63296b18d14c34dd0f37fd3f66cc63",
+      "status": "needs_review",
+      "attempts": 2,
+      "elapsed_s": 8.782,
+      "invoice": {
+        "invoice_number": "INV-2026-1058",
+        "vendor": "Granite Hardware Corp",
+        "invoice_date": "2026-10-10",
+        "currency": "INR",
+        "po_number": "PO-7000",
+        "line_items": [
+          {
+            "description": "Thermal label roll",
+            "quantity": "32",
+            "unit_price": "150.43",
+            "line_total": "4813.76"
+          },
+          {
+            "description": "Shipping carton L",
+            "quantity": "40",
+            "unit_price": "429.52",
+            "line_total": "17180.8"
+          },
+          {
+            "description": "Safety gloves (pair)",
+            "quantity": "3",
+            "unit_price": "16.1",
+            "line_total": "48.3"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "4",
+            "unit_price": "3.21",
+            "line_total": "12.84"
+          },
+          {
+            "description": "Cable tie pack",
+            "quantity": "37",
+            "unit_price": "234.12",
+            "line_total": "8662.44"
+          }
+        ],
+        "subtotal": "30718.14",
+        "tax": "2457.45",
+        "total": "33177.93"
+      },
+      "audit_issues": [
+        "TOTAL_MISMATCH: Subtotal 30718.14 + tax 2457.45 = 33175.59, but total is 33177.93."
+      ],
+      "grounding_issues": [],
+      "errors": []
+    },
+    {
+      "file": "inv_059.pdf",
+      "variant": "digital",
+      "source": "data\\synthetic\\inv_059.pdf",
+      "sha256": "0d7e3482bad0aa9ae01fcb40d58a473c44116303455bcf496bda7ad0e1151b3d",
+      "status": "ok",
+      "attempts": 1,
+      "elapsed_s": 4.466,
+      "invoice": {
+        "invoice_number": "INV-2026-1059",
+        "vendor": "Orbit Office Supplies Pvt Ltd",
+        "invoice_date": "2026-10-21",
+        "currency": "INR",
+        "po_number": "PO-9480",
+        "line_items": [
+          {
+            "description": "Cable tie pack",
+            "quantity": "29",
+            "unit_price": "64.28",
+            "line_total": "1864.12"
+          },
+          {
+            "description": "Cleaning solvent 5L",
+            "quantity": "5",
+            "unit_price": "419.75",
+            "line_total": "2098.75"
+          },
+          {
+            "description": "Hex bolt M8",
+            "quantity": "10",
+            "unit_price": "437.62",
+            "line_total": "4376.2"
+          },
+          {
+            "description": "Pallet wrap roll",
+            "quantity": "18",
+            "unit_price": "264.92",
+            "line_total": "4768.56"
+          },
+          {
+            "description": "Warehouse tape 48mm",
+            "quantity": "17",
+            "unit_price": "9.03",
+            "line_total": "153.51"
+          }
+        ],
+        "subtotal": "13261.14",
+        "tax": "0.0",
+        "total": "13261.14"
+      },
+      "audit_issues": [],
+      "grounding_issues": [],
+      "errors": []
+    }
+  ]
+}
