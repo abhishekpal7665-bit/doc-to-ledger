@@ -81,12 +81,6 @@ Uploads are size-limited, only whitelisted extensions are accepted, and client f
 - **Ungrounded rate**: documents where the model produced numbers not in the source
 - **Docs per minute** and mean attempts per document
 
-`make report` merges every run in `results/` into one table. Results below come from `make bench-*` on the
-author's machine (Ryzen 9 9950X, RTX 5070 Ti 16 GB, 96 GB RAM). Re-run them yourself; nothing here is hand-edited.
-
-| Run | Field acc. | Digital | Scan | Line-item F1 | Exact match | Error detection | False alarms | Docs/min |
-|---|---|---|---|---|---|---|---|---|
-| _run `make report` and paste here_ | | | | | | | | |
 
 **Honest limitations**
 
@@ -115,6 +109,6 @@ tests/          pure-logic tests + pipeline retry tests + signed-webhook API tes
 ## Hire me
 
 Need document extraction, scraping or API automation built and verified like this?
-Find me on Upwork: **[add your profile link]**
+Find me on Upwork: (https://www.upwork.com/freelancers/~0194ccc99047334b88)
 
 MIT licensed.
